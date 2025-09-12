@@ -3,12 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Starnic</title>
+    <title>French psycho</title>
     <link rel="icon" href="/static/img/rocket.png">
     <link rel="stylesheet" href="/static/css/site.css">
     <script type="module" src="https://cdn.jsdelivr.net/gh/starfederation/datastar@main/bundles/datastar.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Antique&display=swap" rel="stylesheet">
 </head>
-<body data-on-load="@get('/load')">
-    <img src="/static/img/rocket.png">
-    <span id="time"></span>
+<body class="fs gz">
+    <div 
+    id="background" class="gz fs"
+    data-signals="{b1: {x: 5000, y:0}}"
+    data-on-interval__duration.20ms="$b1.x += 1; $b1.x %= 10000; $b1.y += 5; $b1.y %= 10000">
+        <div data-style-background-position="$b1.x + 'px ' + $b1.y + 'px'"></div>
+        <div data-style-background-position="$b1.y + 'px ' + $b1.x + 'px'"></div>
+        <div data-style-background-position="$b1.y + 'px ' + -$b1.x + 'px'"></div>
+    </div>
+    <main class="gc">
+        <select
+        class="gp-s"
+        data-bind-style data-on-change="@post('/style')">
+            <option value="">let's see</option>
+            <option value="tailwind">tailwind</option>
+            <option value="yugi">yugi</option>
+            <option value="daisyui">daisy ui</option>
+            <option value="basecoat">basecoat</option>
+            <option value="yugi">yugi</option>
+            <option value="basecoat2">basecoat2</option>
+            <option value="basecoat3">basecoat3</option>
+            <option value="pico">pico</option>
+            <option value="beer">beer.css</option>
+            <option value="bootstrap">bootstrap</option>
+            <option value="shoelace">shoelace</option>
+            <option value="gold">gold.css</option>
+        </select>
+        <div id="card">
+            <img src="/static/img/psycho.gif">
+        </div>
+    </main>
 </body>

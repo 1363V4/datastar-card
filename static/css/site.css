@@ -1,3 +1,45 @@
+@import url('gold.css') layer(gold);
+
+:root {
+    --my-primary: #675d4b;
+    --my-secondary: #685b5b;
+    --my-tertiary: #615c6a;
+    --my-card: #efe1c9;
+}
+
 body {
+    /* for the video */
+    margin-right: 20rem;
+}
+
+#background {
+    z-index: -1;
+    overflow: hidden;
+    div {
+        width: 100%;
+        height: 100%;
+        mix-blend-mode: lighten;
+    }
+    div:first-child {
+        background: radial-gradient(circle at 50% 50%, var(--my-primary), white);
+    }
+    div:nth-child(2) {
+        background: radial-gradient(circle at 50% 50%, var(--my-secondary), white);
+    }
+    div:nth-child(3) {
+        background: radial-gradient(circle at 50% 50%, var(--my-tertiary), white);
+    }
+}
+
+#card {
+    color: var(--my-primary);
+    background: var(--my-card);
+    text-align: center;
     font-size: 1.5rem;
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    header {
+        text-align: end;
+    }
 }
