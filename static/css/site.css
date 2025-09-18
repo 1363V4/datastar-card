@@ -7,7 +7,7 @@
     --my-card: #efe1c9;
 }
 
-body {
+main {
     /* for the video */
     margin-right: 20rem;
 }
@@ -31,6 +31,10 @@ body {
     }
 }
 
+select {
+    cursor: pointer;
+}
+
 #card {
     color: var(--my-primary);
     background: var(--my-card);
@@ -42,4 +46,25 @@ body {
     header {
         text-align: end;
     }
+}
+
+img[data-show] {
+    cursor: pointer;
+}
+
+div[data-popover] {
+    top: unset;
+    bottom: 100%;
+    margin-bottom: .5rem;
+}
+
+#ronan {
+    margin: 1rem;
+    width: 5rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+#confetti {
+    pointer-events: none;
 }

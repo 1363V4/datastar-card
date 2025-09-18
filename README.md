@@ -4,6 +4,9 @@ tailwind card
 too bad it's premium! let's copy from
 https://tailwindcss.com/docs/styling-with-utility-classes#overview
 why no wrap, supp things, then add flex-wrap
+
+You can patch the whole page by sending down a html tag, or just update head by sending a head tag. You also do not need an id on html head or body because those elements are already unique
+
 but if you know tailwind!
 daisy ui (let me suffer for you)
 better but you still have to use tailwind
@@ -30,6 +33,28 @@ basecoat sûr
 
 puis leg ovh
 puis legires fr
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 puis juice de thomas
 

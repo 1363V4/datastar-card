@@ -12,8 +12,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Zen+Antique&display=swap" rel="stylesheet">
 </head>
 <body class="fs gz">
-    <div 
-    id="background" class="gz fs"
+    <div id="background" 
+    class="gz fs"
     data-signals="{b1: {x: 5000, y:0}}"
     data-on-interval__duration.20ms="$b1.x += 1; $b1.x %= 10000; $b1.y += 5; $b1.y %= 10000">
         <div data-style-background-position="$b1.x + 'px ' + $b1.y + 'px'"></div>
@@ -25,6 +25,7 @@
         class="gp-s"
         data-bind-style data-on-change="@post('/style')">
             <option value="">let's see</option>
+            <option value="cookbook">cookbook</option>
             <option value="tailwind">tailwind</option>
             <option value="yugi">yugi</option>
             <option value="daisyui">daisy ui</option>
@@ -32,11 +33,13 @@
             <option value="yugi">yugi</option>
             <option value="basecoat2">basecoat2</option>
             <option value="basecoat3">basecoat3</option>
-            <option value="pico">pico</option>
             <option value="beer">beer.css</option>
+            <option value="pico">pico</option>
             <option value="bootstrap">bootstrap</option>
             <option value="shoelace">shoelace</option>
-            <option value="gold">gold.css</option>
+            <option value="gold">gold</option>
+            <option value="yugi">yugi</option>
+            <option value="gold2">gold2</option>
         </select>
         <div id="card">
             <img src="/static/img/psycho.gif">

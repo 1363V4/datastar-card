@@ -8,7 +8,10 @@
     font-style: normal;
     header {
         text-align: end;
-    }
+    };
+    mix-blend-mode: multiply;
+    mix-blend-mode: darken;
+    mix-blend-mode: exclusion;
 }
 
 .card-front {
@@ -39,4 +42,9 @@ svg {
 
 .card-back {
     background: var(--my-card);
+}
+
+#rocket {
+    mix-blend-mode: soft-light;
+    filter: drop-shadow(0px 0px 4px black);
 }
