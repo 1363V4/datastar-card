@@ -1,3 +1,5 @@
+# random notes don't read
+
 let's see paul allen's card
 
 tailwind card
